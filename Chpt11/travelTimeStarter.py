@@ -52,3 +52,4 @@ print("The total time is: ", timeTotal)
 #     (Hint: segment 2 becomes a 2-3 right triangle.) Then check it.
 #  3. Rewrite the import as "import math". What else must change?
 # ---------------------------------------------------------------
+
