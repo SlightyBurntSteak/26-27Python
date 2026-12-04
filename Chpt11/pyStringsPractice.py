@@ -82,10 +82,13 @@ second = name[1]
 last = name[len(name) - 1] 
 print("First:", first, "Second:", second, "Last:", last)
 
-word = input("First name?")
+word = "First name?"
 middle = word[len(word) // 2] # integer division   
 print(middle)
 
-destination = "Eiffel Tower"
-print(destination[0] + " " + destination[7]) 
+# destination = "Eiffel Tower"
+# print(destination[0] + " " + destination[7]) 
 
+# -- UNICODE examples - Ctrl + Comamand + Spacevar --
+print(chr(127930)) # trumpet
+print(chr(9733)) # star
