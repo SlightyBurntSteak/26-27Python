@@ -18,10 +18,10 @@
 
 # -- INPUTS
 cost = float(input("Cost of new car:                        "))
-miles = int(input("Estimated Miles per year:              "))
-gas = float(input("Estimated Gas price:                     "))
-milesGallon = float(input("Miles per gallon:                "))
-resale = float(input("Estimated resale value after 5 years: "))
+miles = int(input("Estimated Miles per year:               "))
+gas = float(input("Estimated Gas price:                    "))
+milesGallon = float(input("Miles per gallon:                       "))
+resale = float(input("Estimated resale value after 5 years:   "))
 years = 5 # just so its easier to know what the 5 means
 total = 0 # money added up
 
@@ -33,4 +33,4 @@ total = total - ((miles / milesGallon) * 5) # Now 6000 because 1000 added
 total = total + resale 
 
 # -- OUTPUT
-print("\n\nIt would cost you $", abs(total))
+print("\n\nIt would cost you $%.2f" % total)
